@@ -7,4 +7,5 @@
 
 [Expanded Use Case: Coin System (Buyer)](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Coin-System-(Buyer))  
 [Expanded Use Case: Auction System (Buyer)](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Auction-System-(Buyer))  
-[Expanded Use Case: Auction System (Seller)](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Auction-System-(seller))
+[Expanded Use Case: Auction System (Seller)](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Auction-System-(seller))  
+[Expanded Use Case: Lottery (Buyer)](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Lottery-System-(Buyer))
