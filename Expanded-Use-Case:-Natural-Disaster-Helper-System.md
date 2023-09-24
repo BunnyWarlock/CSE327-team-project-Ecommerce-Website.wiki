@@ -6,7 +6,7 @@
 </colgroup>
 <thead>
 <tr class="header">
-<th><strong>Use Case Title:</strong> Natural disaster System</th>
+<th><strong>Use Case Title:</strong> Natural disaster Helper System</th>
 </tr>
 </thead>
 <tbody>
