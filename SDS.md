@@ -5,4 +5,5 @@
 [Expanded Use Case: Manage Wishlist](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Manage-Wishlist)   
  
 
-[Expanded Use Case: Coin System (Buyer)](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Coin-System-(Buyer))
+[Expanded Use Case: Coin System (Buyer)](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Coin-System-(Buyer))  
+[Expanded Use Case: Auction System (Buyer)](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Auction-System-(Buyer))
