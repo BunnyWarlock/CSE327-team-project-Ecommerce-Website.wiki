@@ -8,8 +8,7 @@
 [Expanded Use Case: Auction System (Buyer)](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Auction-System-(Buyer))  
 [Expanded Use Case: Auction System (Seller)](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Auction-System-(seller))  
 [Expanded Use Case: Lottery System (Buyer)](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Lottery-System-(Buyer))  
-[Expanded Use Case: Lottery System (Seller)](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Lottery-System-
-(Seller))  
+[Expanded Use Case: Lottery System (Seller)](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Lottery-System-(Seller))   
 [Expanded Use Case: Customer and Shopping Cart System](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Customer-and-Shopping-Cart-System)  
 [Expanded Use Case: Buyer Seller System](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Buyer-Seller-System)  
 
