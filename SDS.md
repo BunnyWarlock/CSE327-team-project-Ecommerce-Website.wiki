@@ -15,4 +15,6 @@
 
 [Sequence Diagram: Review System](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Sequence-Diagram:-Review-System)  
 [Sequence Diagram: Return product System](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Sequence-Diagram:-Return-product-System)  
-[Sequence Diagram: Auction System](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Sequence-Diagram:-Auction-System)
+[Sequence Diagram: Auction System](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Sequence-Diagram:-Auction-System)  
+
+[UI and Architectural Design Pattern](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/UI-and-Architectural-Design-Pattern)
