@@ -19,4 +19,3 @@
 [Sequence Diagram: Auction System](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Sequence-Diagram:-Auction-System)  
 [Sequence Diagram: Buy Sell and Shopping Cart](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Sequence-Diagram:-Buy-Sell-and-Shopping-Cart)  
 
-[UI and Architectural Design Pattern](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/UI-and-Architectural-Design-Pattern)
