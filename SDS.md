@@ -1,3 +1,5 @@
+[Class Diagram ](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Class-Diagram)
+  
 [Expanded Use Case: Natural Disaster Helper](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Natural-Disaster-Helper-System)  
 [Expanded Use Case: Review System](https://github.com/BunnyWarlock/Best-E-Commerce-Website/wiki/Expanded-Use-Case:-Review-System)  
 
