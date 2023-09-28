@@ -563,4 +563,5 @@ T
 ## Class Diagram
 ![image](https://github.com/BunnyWarlock/Best-E-Commerce-Website/assets/140580759/f6c0b5db-0f64-4057-a0a7-f31dcb15900a)
  
+[SDS .pdf](https://github.com/BunnyWarlock/Best-E-Commerce-Website/files/12746230/SDS.pdf)
 
