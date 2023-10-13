@@ -1,4 +1,4 @@
-# Coding Standards 
+
 
 Coding standards offer multiple benefits. Coding standards enhance code readability, making it easier to understand and maintain. This consistency also contributes to reduced errors and bugs, resulting in a more reliable codebase. Our goal is to make a dynamic, colorful website. So, we can use JavaScript as a backend programming language. Here are some coding standards of JavaScript we can follow:
 
